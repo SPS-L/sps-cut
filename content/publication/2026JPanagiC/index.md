@@ -26,5 +26,5 @@ caption = ""
 +++
 
 {{< rawhtml >}}
-<a href="https://plu.mx/plum/a/?doi=10.1016/j.segy.2026.100239" class="plumx-details"></a>
+<a href="https://plu.mx/plum/a/?doi=10.1109/ACCESS.2026.3733551" class="plumx-details"></a>
 {{< /rawhtml >}}
